@@ -1,2 +1,3 @@
-# hyper-code-reviewer-9laz
-Automated issue comment bot repository
+# Hyper Code Reviewer 9Laz
+
+Automated issue comment bot repository.
